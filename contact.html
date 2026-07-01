@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>COMSATS University - Contact Us</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="contact.css">
+</head>
+<body>
+
+    <div class="top-bar">
+        <div class="top-bar-container">
+            <div class="contact-info">
+                <span><i class="fa-solid fa-phone"></i> +92-51-9247000</span>
+                <span><i class="fa-solid fa-envelope"></i> info@comsats.edu.pk</span>
+            </div>
+            <div class="top-links">
+                <span class="badge">Admissions Open 2026</span>
+                <a href="admissions.html">Apply Now</a>
+            </div>
+        </div>
+    </div>
+
+    <header class="main-header">
+        <div class="header-container">
+            <div class="logo-section" onclick="window.location.href='index.html'" style="cursor:pointer;">
+                <div class="logo-icon">CUI</div>
+                <div class="logo-text">
+                    <h1>COMSATS</h1>
+                    <p>University Islamabad</p>
+                </div>
+            </div>
+            
+            <nav class="nav-links">
+                <a href="index.html">Home</a>
+                <a href="academics.html">Academics</a>
+                <a href="admissions.html">Admissions</a>
+                <a href="contact.html" class="active">Contact Us</a>
+            </nav>
+
+            <div class="header-action">
+                <a href="admissions.html" class="btn-portal">Student Portal</a>
+            </div>
+        </div>
+    </header>
+
+    <section class="page-banner">
+        <div class="banner-content">
+            <h2>Contact Us</h2>
+            <p>We are here to help you around the clock.</p>
+        </div>
+    </section>
+
+    <section class="contact-container">
+        <div class="contact-grid">
+            <div class="info-sidebar">
+                <div class="info-block">
+                    <i class="fa-solid fa-map-location-dot"></i>
+                    <div>
+                        <h4>Main Campus Address</h4>
+                        <p>Park Road, Tarlai Kalan, Islamabad, Pakistan.</p>
+                    </div>
+                </div>
+                <div class="info-block">
+                    <i class="fa-solid fa-phone-volume"></i>
+                    <div>
+                        <h4>Helpline</h4>
+                        <p>+92-51-90495035</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="msg-box">
+                <h3>Send Us a Direct Message</h3>
+                <form onsubmit="event.preventDefault(); alert('Message sent successfully!');">
+                    <div class="input-wrap">
+                        <input type="text" placeholder="Your Name" required>
+                    </div>
+                    <div class="input-wrap">
+                        <textarea rows="5" placeholder="Enter your query here..." required></textarea>
+                    </div>
+                    <button type="submit" class="send-btn">Send Message</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <footer class="main-footer">
+        <p>© 2026 COMSATS University Islamabad. All Rights Reserved.</p>
+    </footer>
+
+</body>
+</html>
